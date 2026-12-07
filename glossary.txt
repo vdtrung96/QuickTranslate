@@ -1,0 +1,16 @@
+﻿# QuickTranslate glossary, used by TranslateGemma (the translation made on this PC).
+# One entry per line:   English term = thuật ngữ tiếng Việt
+# Longer terms take priority. Lines starting with # are ignored.
+# Open this file from the tray menu: QuickTranslate icon > Edit glossary.
+# Keep it to distinctive technical terms. In tests, common words such as
+# "fiber = sợi" made TranslateGemma's translations worse.
+
+piezoresistive = áp trở
+piezoelectric = áp điện
+triboelectric = ma sát điện
+capacitive = điện dung
+nanogenerator = máy phát nano
+triboelectric nanogenerator = máy phát nano ma sát điện
+piezoelectric nanogenerator = máy phát nano áp điện
+thermal drawing = kéo nhiệt
+thermally drawn = kéo nhiệt
